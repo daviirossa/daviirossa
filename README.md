@@ -11,7 +11,7 @@ Estudante de **Desenvolvimento de Sistemas** focado em construir soluções efic
 - 💡 Objetivo: **Aplicar conhecimentos de sala de aula em problemas reais**
 
 ### 🛠️ Tecnologias em estudo
-![HTML5](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML)
 ![CSS3](https://shields.io)
 ![JavaScript](https://shields.io)
 ![Python](https://shields.io)
